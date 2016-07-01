@@ -13,4 +13,4 @@ https://git-scm.com/downloads
 
 2) Open a command prompt / terminal, switch to the folder in which you want to install the software, and run
 
-`git clone http://github.com/AlainPlattner/Seism-O.git`
+`git clone http://github.com/NSGeophysics/Seism-O.git`
